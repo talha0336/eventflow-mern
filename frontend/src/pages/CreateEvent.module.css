@@ -1,0 +1,15 @@
+.page { min-height: 100vh; }
+.content { max-width: 640px; margin: 0 auto; padding: 2.5rem 2rem 4rem; }
+.heading { font-size: 1.75rem; font-weight: 700; margin-bottom: 0.25rem; }
+.sub { color: var(--text-dim); font-size: 0.875rem; margin-bottom: 2rem; }
+.formCard { border-radius: 24px; padding: 2rem; }
+.form { display: flex; flex-direction: column; gap: 1.25rem; }
+.field { display: flex; flex-direction: column; gap: 0.4rem; }
+.field label { font-size: 0.8rem; font-weight: 600; color: var(--text-dim); letter-spacing: 0.03em; }
+.field input, .field textarea, .field select { background: rgba(255,255,255,0.05); border: 1px solid var(--border); border-radius: 12px; padding: 0.75rem 1rem; color: var(--text); font-size: 0.9rem; outline: none; transition: border-color 0.2s; resize: vertical; }
+.field input:focus, .field textarea:focus, .field select:focus { border-color: var(--purple); background: rgba(108,92,231,0.07); }
+.field input::placeholder, .field textarea::placeholder { color: #4A4A5A; }
+.field select option { background: #1A1A28; }
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.submitBtn { padding: 0.9rem; background: var(--gradient-1); color: #fff; border: none; border-radius: 14px; font-size: 0.95rem; font-weight: 700; cursor: pointer; margin-top: 0.5rem; box-shadow: 0 8px 24px rgba(255,107,157,0.2); }
+.submitBtn:disabled { opacity: 0.6; cursor: not-allowed; }

@@ -1,0 +1,15 @@
+.nav { position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 0 2.5rem; height: 64px; border-bottom: 1px solid var(--border); }
+.brand { font-family: 'Space Grotesk', sans-serif; font-size: 1.25rem; font-weight: 700; color: var(--text); }
+.center { display: flex; align-items: center; gap: 2rem; }
+.link { font-size: 0.875rem; font-weight: 500; color: var(--text-dim); transition: color 0.2s; }
+.link:hover { color: var(--text); }
+.right { display: flex; align-items: center; }
+.userRow { display: flex; align-items: center; gap: 0.75rem; }
+.avatar { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.85rem; font-weight: 700; color: #fff; }
+.userName { font-size: 0.875rem; font-weight: 600; color: var(--text-dim); }
+.logoutBtn { padding: 0.4rem 0.9rem; border: 1px solid var(--border); border-radius: 8px; font-size: 0.8rem; color: var(--text-dim); transition: all 0.2s; }
+.logoutBtn:hover { border-color: var(--pink); color: var(--pink); }
+.authBtns { display: flex; gap: 0.75rem; }
+.loginBtn { padding: 0.45rem 1rem; font-size: 0.875rem; font-weight: 600; color: var(--text-dim); transition: color 0.2s; }
+.loginBtn:hover { color: var(--text); }
+.registerBtn { padding: 0.45rem 1.1rem; background: var(--gradient-1); color: #fff; border-radius: 100px; font-size: 0.875rem; font-weight: 600; }

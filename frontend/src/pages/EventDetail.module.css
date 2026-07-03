@@ -1,0 +1,23 @@
+.page { min-height: 100vh; }
+.loadWrap { min-height: 100vh; }
+.loading { text-align: center; padding: 4rem; color: var(--text-dim); font-size: 1rem; }
+.hero { position: relative; padding: 3.5rem 2rem 2.5rem; text-align: center; overflow: hidden; }
+.heroBg { position: absolute; inset: 0; z-index: 0; }
+.heroContent { position: relative; z-index: 1; max-width: 700px; margin: 0 auto; }
+.categoryBadge { display: inline-block; padding: 0.4rem 1.1rem; border-radius: 100px; background: rgba(255,255,255,0.08); border: 1px solid var(--border); font-size: 0.82rem; font-weight: 600; color: var(--text-dim); margin-bottom: 1rem; }
+.title { font-size: 2.2rem; font-weight: 700; line-height: 1.2; margin-bottom: 1.25rem; }
+.metaRow { display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: center; }
+.metaChip { padding: 0.4rem 0.9rem; background: rgba(255,255,255,0.06); border: 1px solid var(--border); border-radius: 100px; font-size: 0.8rem; color: var(--text-dim); }
+.body { max-width: 700px; margin: 0 auto; padding: 1.5rem 2rem 4rem; }
+.mainCard { border-radius: 24px; padding: 2rem; display: flex; flex-direction: column; gap: 1.25rem; }
+.mainCard h2 { font-size: 1.2rem; font-weight: 700; }
+.desc { color: var(--text-dim); line-height: 1.7; font-size: 0.9rem; }
+.organized { font-size: 0.85rem; color: var(--text-dim); }
+.registerBtn { padding: 0.9rem 2rem; background: var(--gradient-1); color: #fff; border: none; border-radius: 14px; font-size: 0.95rem; font-weight: 700; cursor: pointer; transition: box-shadow 0.2s; }
+.registerBtn:hover { box-shadow: 0 8px 24px rgba(255,107,157,0.3); }
+.registerBtn:disabled { opacity: 0.6; cursor: not-allowed; }
+.qrCard { background: rgba(255,255,255,0.04); border: 1px solid rgba(0,217,192,0.3); border-radius: 20px; padding: 1.75rem; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 0.75rem; }
+.qrTitle { font-size: 1.1rem; font-weight: 700; color: var(--cyan); }
+.qrSub { font-size: 0.82rem; color: var(--text-dim); }
+.qrBox { background: rgba(255,255,255,0.05); padding: 1.25rem; border-radius: 16px; }
+.checkedInBadge { font-size: 0.85rem; font-weight: 700; color: var(--cyan); background: rgba(0,217,192,0.1); padding: 0.5rem 1.2rem; border-radius: 100px; border: 1px solid rgba(0,217,192,0.3); }

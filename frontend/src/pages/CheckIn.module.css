@@ -1,0 +1,23 @@
+.page { min-height: 100vh; }
+.content { max-width: 760px; margin: 0 auto; padding: 2rem 2rem 4rem; }
+.header { margin-bottom: 1.5rem; }
+.heading { font-size: 1.4rem; font-weight: 700; margin-bottom: 1rem; }
+.progress { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+.progressNum { font-size: 1.5rem; font-weight: 700; font-family: 'Space Grotesk', sans-serif; color: var(--cyan); }
+.progressLabel { font-size: 0.85rem; color: var(--text-dim); margin-right: 0.5rem; }
+.progressBar { flex: 1; min-width: 120px; height: 8px; background: rgba(255,255,255,0.06); border-radius: 100px; overflow: hidden; }
+.progressFill { height: 100%; background: var(--gradient-2); border-radius: 100px; }
+.search { width: 100%; padding: 0.85rem 1.1rem; background: rgba(255,255,255,0.05); border: 1px solid var(--border); border-radius: 14px; color: var(--text); font-size: 0.9rem; outline: none; margin-bottom: 1.25rem; transition: border-color 0.2s; }
+.search:focus { border-color: var(--purple); }
+.search::placeholder { color: #4A4A5A; }
+.dim { color: var(--text-dim); font-size: 0.9rem; }
+.list { display: flex; flex-direction: column; gap: 0.6rem; }
+.regRow { border-radius: var(--radius-sm); padding: 1rem 1.25rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; transition: background 0.2s; }
+.checkedRow { opacity: 0.6; }
+.userInfo { display: flex; align-items: center; gap: 0.9rem; }
+.avatar { width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.95rem; font-weight: 700; color: #fff; flex-shrink: 0; }
+.userName { font-size: 0.9rem; font-weight: 600; }
+.userEmail { font-size: 0.76rem; color: var(--text-dim); }
+.checkedTime { font-size: 0.72rem; color: var(--cyan); margin-top: 2px; }
+.doneBadge { font-size: 0.78rem; font-weight: 700; color: var(--cyan); background: rgba(0,217,192,0.1); padding: 5px 12px; border-radius: 100px; border: 1px solid rgba(0,217,192,0.25); white-space: nowrap; }
+.checkInBtn { padding: 0.5rem 1.1rem; background: var(--gradient-1); color: #fff; border: none; border-radius: 10px; font-size: 0.82rem; font-weight: 700; white-space: nowrap; }
