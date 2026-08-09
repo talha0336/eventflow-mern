@@ -11,6 +11,7 @@ import StudentDashboard from './pages/StudentDashboard';
 import OrganizerDashboard from './pages/OrganizerDashboard';
 import CreateEvent from './pages/CreateEvent';
 import CheckIn from './pages/CheckIn';
+import AdminDashboard from './pages/AdminDashboard';
 
 const Private = ({ children, roles }) => {
   const { user, loading } = useAuth();
@@ -38,6 +39,7 @@ function App() {
           <Route path="/organizer" element={<Private roles={['organizer','admin']}><OrganizerDashboard /></Private>} />
           <Route path="/organizer/create" element={<Private roles={['organizer','admin']}><CreateEvent /></Private>} />
           <Route path="/organizer/checkin/:eventId" element={<Private roles={['organizer','admin']}><CheckIn /></Private>} />
+          <Route path="/admin" element={<Private roles={['admin']}><AdminDashboard /></Private>} />
         </Routes>
       </BrowserRouter>
     </AuthProvider>
